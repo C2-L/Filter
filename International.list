@@ -1,6 +1,6 @@
-# Update Time: 12/26/2026 10:02:31
+# Update Time: 12/27/2026 00:08:31
 # Ruleset Name: International
-# Total: 7610
+# Total: 7611
 
 DOMAIN,ai.google.dev
 DOMAIN,aistudio.google.com
@@ -6961,6 +6961,7 @@ DOMAIN-SUFFIX,weijingsheng.org
 DOMAIN-SUFFIX,weiming.info
 DOMAIN-SUFFIX,weiquanwang.org
 DOMAIN-SUFFIX,weisuo.ws
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,welovecock.com
 DOMAIN-SUFFIX,welt.de
 DOMAIN-SUFFIX,wemigrate.org
