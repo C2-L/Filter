@@ -12,4 +12,6 @@ DOMAIN,gyplay1.xxlb.net
 DOMAIN,gyplay2.xxlb.net
 DOMAIN,emby.ichinosekotomi.com
 DOMAIN,freestream.startspoint.com
+DOMAIN,media.nijigem.by
+DOMAIN-SUFFIX,cdn.bgp.yt
 IP-CIDR,209.141.61.153/32
